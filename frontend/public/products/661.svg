@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="420">
+<rect width="600" height="420" fill="#2563eb"/>
+<rect x="35" y="35" width="530" height="350" rx="28" fill="#fff" opacity=".16"/>
+<circle cx="300" cy="180" r="92" fill="#fff" opacity=".9"/>
+<rect x="235" y="135" width="130" height="90" rx="16" fill="#2563eb"/>
+<text x="300" y="285" text-anchor="middle" font-family="Arial" font-size="30" font-weight="700" fill="#fff">PHONE</text>
+<text x="300" y="330" text-anchor="middle" font-family="Arial" font-size="22" fill="#fff">Mahsulot #661</text>
+</svg>

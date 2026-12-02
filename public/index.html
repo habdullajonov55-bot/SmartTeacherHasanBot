@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Teacher</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Inter,Arial,sans-serif;background:#07111f;color:#fff;min-height:100vh}
+.hero{max-width:1100px;margin:auto;padding:80px 24px 50px;text-align:center}
+.badge{display:inline-block;padding:9px 16px;border:1px solid #274463;border-radius:999px;background:#0d1d31;color:#8ed0ff}
+h1{font-size:clamp(42px,8vw,82px);margin:22px 0 12px;letter-spacing:-3px}
+.gradient{background:linear-gradient(90deg,#5ee7ff,#a78bfa,#6ee7b7);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{max-width:680px;margin:0 auto;color:#a9b8c9;font-size:19px;line-height:1.7}
+.buttons{display:flex;gap:14px;justify-content:center;margin:30px 0;flex-wrap:wrap}
+.btn{padding:14px 22px;border-radius:14px;text-decoration:none;font-weight:700;background:#fff;color:#07111f}
+.btn.alt{background:#10253c;color:#fff;border:1px solid #274463}
+.cards{max-width:1050px;margin:20px auto 70px;padding:0 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.card{padding:25px;border:1px solid #1d3652;border-radius:20px;background:rgba(13,29,49,.75);box-shadow:0 15px 50px rgba(0,0,0,.18)}
+.icon{font-size:30px}.card h3{margin-bottom:8px}.card p{color:#93a6ba;line-height:1.6}
+footer{text-align:center;color:#71869c;padding:30px}
+</style>
+</head>
+<body>
+<section class="hero">
+  <span class="badge">🎓 Zamonaviy ta’lim platformasi</span>
+  <h1><span class="gradient">SMART TEACHER</span></h1>
+  <p class="sub">Test ishlang, ball to‘plang, reytingda ko‘tariling va o‘z natijalaringizni kuzating. Telegram bot bilan birga ishlaydigan mini web platforma.</p>
+  <div class="buttons">
+    <a class="btn" href="https://t.me/" target="_blank">🤖 Telegram bot</a>
+    <a class="btn alt" href="/health">⚡ System status</a>
+  </div>
+</section>
+<section class="cards">
+  <div class="card"><div class="icon">📝</div><h3>Interaktiv testlar</h3><p>Variantlardan tanlang va darhol natijangizni oling.</p></div>
+  <div class="card"><div class="icon">🏆</div><h3>TOP reyting</h3><p>Ball to‘plang va eng kuchli o‘quvchilar qatoriga chiqing.</p></div>
+  <div class="card"><div class="icon">📊</div><h3>Statistika</h3><p>Testlar va ballaringizni bitta joyda kuzating.</p></div>
+  <div class="card"><div class="icon">🤖</div><h3>AI yordamchi</h3><p>Keyingi bosqichda aqlli yordamchi funksiyasini ulash mumkin.</p></div>
+</section>
+<footer>© 2026 SMART TEACHER · Node.js + PostgreSQL</footer>
+</body>
+</html>
